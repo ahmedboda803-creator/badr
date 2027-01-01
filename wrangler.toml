@@ -1,0 +1,8 @@
+name = "badr"
+compatibility_date = "2026-12-18"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "badr-db"
+database_id = "269a72d4-2876-4f4d-98dd-a17feaf77414"

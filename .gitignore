@@ -1,0 +1,23 @@
+# أسرار وبيانات محلية — ما تدخلش المستودع أبداً
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+.wrangler
+*.pem
+*.key
+credentials.json
+.badr-creds/
+
+# اعتماديات
+node_modules/
+
+# مخرجات وملفات مؤقتة
+dist/
+*.log
+.DS_Store
+Thumbs.db
+*.sqlite
+*.sqlite3
+*.db

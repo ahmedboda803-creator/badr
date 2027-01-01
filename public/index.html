@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F2621F">
+<meta name="description" content="مطعم بدر - فرايد تشيكن، بيتزا، كريب. اطلب أونلاين من سمالوط، المنيا. دفع عند الاستلام أو فودافون كاش.">
+<title>مطعم بدر | اطلب أونلاين</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/img/icon-192.png?v=3">
+<link rel="apple-touch-icon" href="/img/icon-192.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app.css?v=7">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <div class="brandmark"><picture><source srcset="/img/icon-192.webp?v=3" type="image/webp"><img src="/img/icon-192.png?v=3" alt="MR BADR" width="40" height="40" fetchpriority="high" decoding="async"></picture></div>
+    <div class="brand-txt grow">
+      <b id="hdr-name">مطعم بدر</b>
+      <span id="hdr-sub">فرايد تشيكن · بيتزا · كريب</span>
+    </div>
+    <span id="hdr-state" class="chip"><i class="dot"></i> مفتوح</span>
+    <button class="iconbtn" onclick="App.go('cart')" aria-label="السلة">
+      <svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6 5 3H2"/></svg>
+      <span class="badge hide" id="cart-badge">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="view" class="wrap"></main>
+
+<nav class="nav">
+  <div class="in">
+    <button data-nav="home" onclick="App.go('home')">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>الرئيسية
+    </button>
+    <button data-nav="menu" onclick="App.go('menu')">
+      <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>المنيو
+    </button>
+    <button data-nav="orders" onclick="App.go('orders')">
+      <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>طلباتي
+    </button>
+    <button data-nav="account" onclick="App.go('account')">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>حسابي
+    </button>
+  </div>
+</nav>
+
+<button id="fab" class="fab hide" onclick="App.go('cart')"></button>
+
+<div id="scrim" class="scrim" onclick="App.closeSheet()"></div>
+<div id="sheet" class="sheet">
+  <div class="grab"></div>
+  <div class="head"><b id="sheet-title"></b><button class="close" onclick="App.closeSheet()">✕</button></div>
+  <div class="scroll" id="sheet-body"></div>
+  <div class="foot hide" id="sheet-foot"></div>
+</div>
+<div id="toast" class="toast"></div>
+
+<script src="/app.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171310">
+<title>لوحة تحكم مطعم بدر</title>
+<link rel="icon" href="/img/icon-192.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app.css">
+<style>
+body{background:#F4EEE7;padding-bottom:0}
+.abar{background:#171310;color:#fff;position:sticky;top:0;z-index:50}
+.abar .in{max-width:900px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.abar b{font-size:15px}
+.abar .sub{font-size:11px;opacity:.6}
+.atabs{background:#231C17;color:#fff;position:sticky;top:58px;z-index:49;overflow-x:auto;scrollbar-width:none}
+.atabs::-webkit-scrollbar{display:none}
+.atabs .in{max-width:900px;margin:0 auto;display:flex;gap:4px;padding:0 10px}
+.atabs button{padding:11px 14px;font-size:13px;font-weight:700;color:rgba(255,255,255,.62);white-space:nowrap;border-bottom:2px solid transparent}
+.atabs button.on{color:#fff;border-color:var(--brand)}
+main{max-width:900px;margin:0 auto;padding:16px}
+.ocard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.ocard.new{border-color:#F2C9A8;box-shadow:0 0 0 3px rgba(242,98,31,.08)}
+.ohead{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.ocode{font-weight:800;font-size:15px}
+.ometa{font-size:12px;color:var(--muted)}
+.oline{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-bottom:1px dashed #F2EAE1}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.acts .btn{padding:8px 12px;font-size:12.5px;border-radius:10px;width:auto}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{text-align:right;font-size:11.5px;color:var(--muted);font-weight:700;padding:8px 6px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px 6px;border-bottom:1px solid #F6EEE6;vertical-align:middle}
+.tbl input[type=text],.tbl input[type=number]{width:100%;padding:7px 9px;border-radius:9px;border:1px solid var(--line);font-size:13px}
+.mini{font-size:11px;padding:5px 9px;border-radius:8px;background:var(--soft);font-weight:700}
+.mini.on{background:#E8F6EE;color:var(--ok)}
+.mini.off{background:#FBECEA;color:var(--bad)}
+.loginbox{max-width:380px;margin:12vh auto 0;background:#fff;border-radius:20px;padding:24px;border:1px solid var(--line);box-shadow:var(--shadow)}
+h3{margin:0 0 10px;font-size:15px}
+.sect{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:560px){.grid4{grid-template-columns:repeat(2,1fr)}.tbl{font-size:12px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="toast" class="toast"></div>
+<script src="/admin.js?v=8"></script>
+</body>
+</html>
